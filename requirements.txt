@@ -1,0 +1,6 @@
+fastapi==0.165.2
+uvicorn[standard]==0.56.0
+python-multipart==0.0.34
+# 测试/自测用途（镜像运行本身不需要）：
+pytest==9.2.0
+httpx==0.29.0
